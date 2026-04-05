@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BankomatApp</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bankomat">
+    <div id="display" class="display">Välkommen! logga in.</div>
+    <input type="password" id="pin" class="pin" readonly placeholder="Ange PIN-kod" />
+
+    <!-- knappar för inmatning avp PIN-kod -->
+    <div id="numpad" class="numpad">
+        <button onclick="appendDigit(1)">1</button>
+        <button onclick="appendDigit(2)">2</button>
+        <button onclick="appendDigit(3)">3</button>  
+        <button onclick="appendDigit(4)">4</button>
+        <button onclick="appendDigit(5)">5</button>
+        <button onclick="appendDigit(6)">6</button>
+        <button onclick="appendDigit(7)">7</button>
+        <button onclick="appendDigit(8)">8</button>
+        <button onclick="appendDigit(9)">9</button>
+        <button onclick="appendDigit(0)">0</button>
+        <button onclick="clearInput()">Rensa</button>      
+    </div>
+
+    <!-- knappar för funktioner -->
+    <div class="knappar">
+      <button onclick="login()" class="button">Logga in</button>
+      <button onclick="deposit()" class="button">Sätt in pengar</button>
+      <button onclick="withdraw()" class="button">Ta ut pengar</button>
+      <button onclick="showBalance()" class="button">Visa saldo</button>
+      <button onclick="logout()" class="button">Logga ut</button>
+    </div>
+  </div>
+    <script src="script.js"></script>  
+</body>
+</html>
